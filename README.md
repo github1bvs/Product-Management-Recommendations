@@ -61,6 +61,12 @@ Objective: Prove outcomes and keep improving the product.
 - Amplitude / Pendo for product analytics and user behavior.
 
 
+## References
+- Based on my own experience in product management across SaaS, telecom, and enterprise platforms.
+- Drawn from my own experience leading product roadmaps, prioritization, and Agile delivery.
+- Based on my own experience with AI-era product practices, including responsible AI and model-risk governance.
+
+
 ## Contributors
 - Author — Venkata Swamy Bathala
 - Reviewer — Venkata Swamy Bathala
